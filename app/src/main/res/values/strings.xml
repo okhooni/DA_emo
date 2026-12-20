@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DA</string>
+    <string name="ime_name">DA</string>
+    <string name="subtype_da">DA 이모티콘</string>
+    <string name="tab_recent">최근</string>
+    <string name="empty_recent">이모티콘을 탭해 전송하면 여기에 자동으로 쌓입니다.</string>
+    <string name="switch_keyboard_desc">이전 키보드로 전환</string>
+    <string name="sync_packs_desc">새 이모티콘 팩 동기화</string>
+</resources>

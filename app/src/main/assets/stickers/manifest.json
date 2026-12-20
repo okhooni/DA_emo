@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "aegyo",
+      "title": "애교&스킨쉽",
+      "icon": "aegyo/aegyo_01.png",
+      "stickers": [
+        {
+          "id": "aegyo_01",
+          "label": "애교 브이",
+          "file": "aegyo/aegyo_01.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "aegyo_02",
+          "label": "고양이 모드",
+          "file": "aegyo/aegyo_02.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "aegyo_03",
+          "label": "하트 빔",
+          "file": "aegyo/aegyo_03.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "aegyo_04",
+          "label": "포옹 모드",
+          "file": "aegyo/aegyo_04.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "aegyo_05",
+          "label": "볼 콕 측정",
+          "file": "aegyo/aegyo_05.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "aegyo_06",
+          "label": "무릎 베개",
+          "file": "aegyo/aegyo_06.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "aegyo_07",
+          "label": "수줍음",
+          "file": "aegyo/aegyo_07.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "aegyo_08",
+          "label": "손잡기",
+          "file": "aegyo/aegyo_08.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "aegyo_09",
+          "label": "백허그",
+          "file": "aegyo/aegyo_09.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "aegyo_10",
+          "label": "볼 뽀뽀",
+          "file": "aegyo/aegyo_10.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "aegyo_11",
+          "label": "사랑해 고백",
+          "file": "aegyo/aegyo_11.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "aegyo_12",
+          "label": "쓰담쓰담",
+          "file": "aegyo/aegyo_12.png",
+          "mime": "image/png"
+        }
+      ]
+    },
+    {
+      "id": "kiss",
+      "title": "키스",
+      "icon": "kiss/kiss_05.png",
+      "stickers": [
+        {
+          "id": "kiss_01",
+          "label": "풍선껌 키스",
+          "file": "kiss/kiss_01.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "kiss_02",
+          "label": "달콤한 들기",
+          "file": "kiss/kiss_02.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "kiss_03",
+          "label": "어깨 너머로",
+          "file": "kiss/kiss_03.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "kiss_04",
+          "label": "더블 윙크",
+          "file": "kiss/kiss_04.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "kiss_05",
+          "label": "우산 속 입맞춤",
+          "file": "kiss/kiss_05.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "kiss_06",
+          "label": "손가락 꼬기",
+          "file": "kiss/kiss_06.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "kiss_07",
+          "label": "이마 뽀뽀",
+          "file": "kiss/kiss_07.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "kiss_08",
+          "label": "가벼운 키스",
+          "file": "kiss/kiss_08.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "kiss_09",
+          "label": "당겨서 뽀뽀",
+          "file": "kiss/kiss_09.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "kiss_10",
+          "label": "하트 밧줄 키스",
+          "file": "kiss/kiss_10.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "kiss_11",
+          "label": "숨 가쁜 키스",
+          "file": "kiss/kiss_11.png",
+          "mime": "image/png"
+        },
+        {
+          "id": "kiss_12",
+          "label": "기습 뽀뽀",
+          "file": "kiss/kiss_12.png",
+          "mime": "image/png"
+        }
+      ]
+    }
+  ]
+}

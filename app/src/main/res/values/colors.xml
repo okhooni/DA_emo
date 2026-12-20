@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="da_bg">#F5F6F8</color>
+    <color name="da_bar_bg">#FFFFFF</color>
+    <color name="da_surface">#FFFFFF</color>
+    <color name="da_accent">#22252A</color>
+    <color name="da_accent_rose">#D96C7E</color>
+    <color name="da_text_primary">#1B1D21</color>
+    <color name="da_text_secondary">#6B7280</color>
+    <color name="da_divider">#E5E7EB</color>
+    <color name="da_tab_inactive_bg">#ECEEF2</color>
+</resources>
